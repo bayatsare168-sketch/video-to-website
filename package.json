@@ -1,0 +1,17 @@
+{
+  "name": "website",
+  "version": "1.0.0",
+  "description": "یک وبسایت حرفه‌ای",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html",
+    "build": "echo \"Build script\"",
+    "test": "jest"
+  },
+  "keywords": [
+    "website",
+    "professional"
+  ],
+  "author": "",
+  "license": "MIT"
+}
